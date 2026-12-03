@@ -1,0 +1,122 @@
+[
+  {
+    "file": "Frame_16x9.fbx",
+    "mesh_count": 13,
+    "triangles": 4290,
+    "meter_marker": 1.0,
+    "bounds_blender_xyz": [
+      2.0,
+      0.142,
+      1.2872
+    ],
+    "validation": "passed"
+  },
+  {
+    "file": "Standee_01_Jiangshi.fbx",
+    "mesh_count": 1,
+    "triangles": 1032,
+    "meter_marker": 1.0,
+    "bounds_blender_xyz": [
+      1.2652,
+      0.012,
+      1.72
+    ],
+    "validation": "passed"
+  },
+  {
+    "file": "Standee_02_GothicPriest.fbx",
+    "mesh_count": 1,
+    "triangles": 1396,
+    "meter_marker": 1.0,
+    "bounds_blender_xyz": [
+      1.1514,
+      0.012,
+      1.72
+    ],
+    "validation": "passed"
+  },
+  {
+    "file": "Standee_03_DarkDemon.fbx",
+    "mesh_count": 1,
+    "triangles": 748,
+    "meter_marker": 1.0,
+    "bounds_blender_xyz": [
+      1.4605,
+      0.012,
+      1.78
+    ],
+    "validation": "passed"
+  },
+  {
+    "file": "Standee_04_ContemporaryAgent.fbx",
+    "mesh_count": 1,
+    "triangles": 264,
+    "meter_marker": 1.0,
+    "bounds_blender_xyz": [
+      0.5855,
+      0.012,
+      1.72
+    ],
+    "validation": "passed"
+  },
+  {
+    "file": "Standee_05_FantasyNun.fbx",
+    "mesh_count": 1,
+    "triangles": 936,
+    "meter_marker": 1.0,
+    "bounds_blender_xyz": [
+      1.1704,
+      0.012,
+      1.74
+    ],
+    "validation": "passed"
+  },
+  {
+    "file": "Standee_06_MarineBeastkin.fbx",
+    "mesh_count": 1,
+    "triangles": 648,
+    "meter_marker": 1.0,
+    "bounds_blender_xyz": [
+      1.4271,
+      0.012,
+      1.68
+    ],
+    "validation": "passed"
+  },
+  {
+    "file": "Standee_07_AndroidRat.fbx",
+    "mesh_count": 1,
+    "triangles": 160,
+    "meter_marker": 1.0,
+    "bounds_blender_xyz": [
+      0.8564,
+      0.012,
+      1.78
+    ],
+    "validation": "passed"
+  },
+  {
+    "file": "Standee_08_AndroidMaid.fbx",
+    "mesh_count": 1,
+    "triangles": 588,
+    "meter_marker": 1.0,
+    "bounds_blender_xyz": [
+      1.124,
+      0.012,
+      1.68
+    ],
+    "validation": "passed"
+  },
+  {
+    "file": "Standee_Base.fbx",
+    "mesh_count": 12,
+    "triangles": 3480,
+    "meter_marker": 1.0,
+    "bounds_blender_xyz": [
+      0.88,
+      0.5321,
+      0.5885
+    ],
+    "validation": "passed"
+  }
+]

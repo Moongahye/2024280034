@@ -51,7 +51,7 @@ PrefabInstance:
     - target: {fileID: -4429576468602203823, guid: 69457b64ab5420a439bc5bc23057aee4, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 62e1ac61e7c984040ba8f1b560cbbdb5, type: 2}
+      objectReference: {fileID: 2100000, guid: cf1dcc638f6848b4f81a3a1946bcb909, type: 2}
     - target: {fileID: 919132149155446097, guid: 69457b64ab5420a439bc5bc23057aee4, type: 3}
       propertyPath: m_Name
       value: standee_agent

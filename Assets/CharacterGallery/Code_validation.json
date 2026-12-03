@@ -1,0 +1,5 @@
+{
+  "csharp_syntax": "passed",
+  "unity_compilation": "not run; Unity Editor unavailable",
+  "shader_compilation": "not run; Unity Editor unavailable"
+}

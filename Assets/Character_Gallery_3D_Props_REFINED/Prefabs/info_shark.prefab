@@ -51,7 +51,7 @@ PrefabInstance:
     - target: {fileID: -4406000916225473730, guid: 4ed10f94cf282a0439a9e843277a30b4, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 14b79c7e4c7bb8c4290123f542c350dc, type: 2}
+      objectReference: {fileID: 2100000, guid: 9d9bc8030deffbd4e89da057e8e2596b, type: 2}
     - target: {fileID: 919132149155446097, guid: 4ed10f94cf282a0439a9e843277a30b4, type: 3}
       propertyPath: m_Name
       value: info_shark

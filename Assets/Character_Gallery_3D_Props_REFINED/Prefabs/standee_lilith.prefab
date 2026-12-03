@@ -51,7 +51,7 @@ PrefabInstance:
     - target: {fileID: -4429576468602203823, guid: df1e67308ca4247409be3313b0f519b7, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: b97ad6f59eebf2447b4e4f38deb30c9c, type: 2}
+      objectReference: {fileID: 2100000, guid: 3540c0b199f7da540bd1710ac1427591, type: 2}
     - target: {fileID: 919132149155446097, guid: df1e67308ca4247409be3313b0f519b7, type: 3}
       propertyPath: m_Name
       value: standee_lilith

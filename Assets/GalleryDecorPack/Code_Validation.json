@@ -1,0 +1,12 @@
+{
+  "csharp_syntax": "passed",
+  "fbx_reimport": "14/14 passed",
+  "unity_editor_compilation": "not run; Unity Editor unavailable",
+  "unity_play_mode": "not run; Unity Editor unavailable",
+  "reference_layout": "illustrative; no exact scene dimensions provided",
+  "excluded_character": "05",
+  "separate_room_groups": [
+    "Marine06",
+    "Maid08"
+  ]
+}

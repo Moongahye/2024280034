@@ -51,7 +51,7 @@ PrefabInstance:
     - target: {fileID: -6519919669229920727, guid: b917c816f995cca40be7f0ec3f0ba342, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: aa725b3f8cc2fda45bf4e0b2eaa51b60, type: 2}
+      objectReference: {fileID: 2100000, guid: d7c55916eb9952442bf44cd1ff30a9d3, type: 2}
     - target: {fileID: 919132149155446097, guid: b917c816f995cca40be7f0ec3f0ba342, type: 3}
       propertyPath: m_Name
       value: board_jiangshi

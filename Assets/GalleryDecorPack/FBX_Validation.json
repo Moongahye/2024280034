@@ -1,0 +1,170 @@
+[
+  {
+    "asset": "01_WallPanel",
+    "status": "passed",
+    "triangles": 1164,
+    "mesh_renderers": 3,
+    "unit_meters": 1.0,
+    "bounds_unity_xyz": [
+      1.64,
+      1.0675,
+      0.1065
+    ]
+  },
+  {
+    "asset": "02_CornerPilaster",
+    "status": "passed",
+    "triangles": 756,
+    "mesh_renderers": 2,
+    "unit_meters": 1.0,
+    "bounds_unity_xyz": [
+      0.3,
+      2.645,
+      0.22
+    ]
+  },
+  {
+    "asset": "03_WallSconce",
+    "status": "passed",
+    "triangles": 1392,
+    "mesh_renderers": 3,
+    "unit_meters": 1.0,
+    "bounds_unity_xyz": [
+      0.19106,
+      0.48,
+      0.32003
+    ]
+  },
+  {
+    "asset": "04_PictureLight",
+    "status": "passed",
+    "triangles": 1376,
+    "mesh_renderers": 3,
+    "unit_meters": 1.0,
+    "bounds_unity_xyz": [
+      0.82,
+      0.16173,
+      0.30774
+    ]
+  },
+  {
+    "asset": "05_GalleryBench",
+    "status": "passed",
+    "triangles": 1860,
+    "mesh_renderers": 3,
+    "unit_meters": 1.0,
+    "bounds_unity_xyz": [
+      1.46,
+      0.51515,
+      0.488
+    ]
+  },
+  {
+    "asset": "06_RopeBarrier",
+    "status": "passed",
+    "triangles": 2544,
+    "mesh_renderers": 3,
+    "unit_meters": 1.0,
+    "bounds_unity_xyz": [
+      1.5791,
+      0.921,
+      0.2591
+    ]
+  },
+  {
+    "asset": "07_InfoLectern",
+    "status": "passed",
+    "triangles": 1196,
+    "mesh_renderers": 3,
+    "unit_meters": 1.0,
+    "bounds_unity_xyz": [
+      0.43,
+      1.0967,
+      0.31
+    ]
+  },
+  {
+    "asset": "08_CornerPlanter",
+    "status": "passed",
+    "triangles": 2644,
+    "mesh_renderers": 5,
+    "unit_meters": 1.0,
+    "bounds_unity_xyz": [
+      0.708,
+      1.39834,
+      0.74264
+    ]
+  },
+  {
+    "asset": "09_DoorSurround",
+    "status": "passed",
+    "triangles": 1082,
+    "mesh_renderers": 2,
+    "unit_meters": 1.0,
+    "bounds_unity_xyz": [
+      1.68,
+      2.64,
+      0.204
+    ]
+  },
+  {
+    "asset": "10_EntranceSign",
+    "status": "passed",
+    "triangles": 1528,
+    "mesh_renderers": 3,
+    "unit_meters": 1.0,
+    "bounds_unity_xyz": [
+      1.65,
+      0.43,
+      0.0635
+    ]
+  },
+  {
+    "asset": "11_MarineSpecimen",
+    "status": "passed",
+    "triangles": 4744,
+    "mesh_renderers": 7,
+    "unit_meters": 1.0,
+    "bounds_unity_xyz": [
+      0.76,
+      1.405,
+      0.67
+    ]
+  },
+  {
+    "asset": "12_MarineSonar",
+    "status": "passed",
+    "triangles": 3724,
+    "mesh_renderers": 4,
+    "unit_meters": 1.0,
+    "bounds_unity_xyz": [
+      0.51,
+      1.25303,
+      0.38
+    ]
+  },
+  {
+    "asset": "13_MaidTeaCart",
+    "status": "passed",
+    "triangles": 6748,
+    "mesh_renderers": 6,
+    "unit_meters": 1.0,
+    "bounds_unity_xyz": [
+      0.794,
+      0.963,
+      0.46
+    ]
+  },
+  {
+    "asset": "14_MaidHaloClock",
+    "status": "passed",
+    "triangles": 4660,
+    "mesh_renderers": 5,
+    "unit_meters": 1.0,
+    "bounds_unity_xyz": [
+      0.60196,
+      1.521,
+      0.46927
+    ]
+  }
+]

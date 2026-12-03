@@ -1,0 +1,855 @@
+{
+  "version": 1,
+  "materials": [
+    {
+      "name": "GD_Graphite",
+      "color": "#222329",
+      "metallic": 0.55,
+      "smoothness": 0.6599999999999999,
+      "alpha": 1,
+      "emission": 0
+    },
+    {
+      "name": "GD_Walnut",
+      "color": "#35231F",
+      "metallic": 0.05,
+      "smoothness": 0.52,
+      "alpha": 1,
+      "emission": 0
+    },
+    {
+      "name": "GD_Brass",
+      "color": "#B9A078",
+      "metallic": 0.72,
+      "smoothness": 0.71,
+      "alpha": 1,
+      "emission": 0
+    },
+    {
+      "name": "GD_Burgundy",
+      "color": "#651F32",
+      "metallic": 0.03,
+      "smoothness": 0.32999999999999996,
+      "alpha": 1,
+      "emission": 0
+    },
+    {
+      "name": "GD_Ivory",
+      "color": "#EAE4D8",
+      "metallic": 0.08,
+      "smoothness": 0.71,
+      "alpha": 1,
+      "emission": 0
+    },
+    {
+      "name": "GD_Rubber",
+      "color": "#101218",
+      "metallic": 0,
+      "smoothness": 0.19999999999999996,
+      "alpha": 1,
+      "emission": 0
+    },
+    {
+      "name": "GD_Foliage",
+      "color": "#4E5B50",
+      "metallic": 0,
+      "smoothness": 0.35,
+      "alpha": 1,
+      "emission": 0
+    },
+    {
+      "name": "GD_FoliageWine",
+      "color": "#774552",
+      "metallic": 0,
+      "smoothness": 0.38,
+      "alpha": 1,
+      "emission": 0
+    },
+    {
+      "name": "GD_Teal",
+      "color": "#327D80",
+      "metallic": 0.35,
+      "smoothness": 0.65,
+      "alpha": 1,
+      "emission": 0
+    },
+    {
+      "name": "GD_Lavender",
+      "color": "#A78ABE",
+      "metallic": 0.3,
+      "smoothness": 0.62,
+      "alpha": 1,
+      "emission": 0
+    },
+    {
+      "name": "GD_WarmGlow",
+      "color": "#FFD39A",
+      "metallic": 0,
+      "smoothness": 0.7,
+      "alpha": 1,
+      "emission": 2
+    },
+    {
+      "name": "GD_TealGlow",
+      "color": "#5DC9C4",
+      "metallic": 0,
+      "smoothness": 0.75,
+      "alpha": 1,
+      "emission": 1.6
+    },
+    {
+      "name": "GD_LimeGlow",
+      "color": "#C6DF80",
+      "metallic": 0,
+      "smoothness": 0.72,
+      "alpha": 1,
+      "emission": 1.4
+    },
+    {
+      "name": "GD_LavenderGlow",
+      "color": "#C2ADE7",
+      "metallic": 0,
+      "smoothness": 0.7,
+      "alpha": 1,
+      "emission": 1.6
+    },
+    {
+      "name": "GD_Glass",
+      "color": "#9DC5CE",
+      "metallic": 0.0,
+      "smoothness": 0.88,
+      "alpha": 0.16,
+      "emission": 0
+    },
+    {
+      "name": "GD_Tea",
+      "color": "#49312B",
+      "metallic": 0,
+      "smoothness": 0.8200000000000001,
+      "alpha": 1,
+      "emission": 0
+    }
+  ],
+  "assets": [
+    {
+      "id": "01_WallPanel",
+      "label": "벽 하단 패널",
+      "group": "Common",
+      "pivot": "floor",
+      "size": {
+        "x": 1.64,
+        "y": 1.0675,
+        "z": 0.1065
+      },
+      "lights": [],
+      "triangles": 1164,
+      "renderers": 3
+    },
+    {
+      "id": "02_CornerPilaster",
+      "label": "슬림 기둥 장식",
+      "group": "Common",
+      "pivot": "floor",
+      "size": {
+        "x": 0.3,
+        "y": 2.645,
+        "z": 0.22
+      },
+      "lights": [],
+      "triangles": 756,
+      "renderers": 2
+    },
+    {
+      "id": "03_WallSconce",
+      "label": "따뜻한 벽등",
+      "group": "Common",
+      "pivot": "wall",
+      "size": {
+        "x": 0.1911,
+        "y": 0.48,
+        "z": 0.32
+      },
+      "lights": [
+        {
+          "position": {
+            "x": 0,
+            "y": 0.04,
+            "z": -0.25
+          },
+          "color": "#FFD39A",
+          "intensity": 1.4,
+          "range": 2.5,
+          "spot": false
+        }
+      ],
+      "triangles": 1392,
+      "renderers": 3
+    },
+    {
+      "id": "04_PictureLight",
+      "label": "액자 조명",
+      "group": "Common",
+      "pivot": "wall",
+      "size": {
+        "x": 0.82,
+        "y": 0.1617,
+        "z": 0.3081
+      },
+      "lights": [
+        {
+          "position": {
+            "x": 0,
+            "y": -0.12,
+            "z": -0.23
+          },
+          "direction": {
+            "x": 0,
+            "y": -0.86,
+            "z": -0.5
+          },
+          "color": "#FFE3B9",
+          "intensity": 3,
+          "range": 3.2,
+          "spot": true
+        }
+      ],
+      "triangles": 1376,
+      "renderers": 3
+    },
+    {
+      "id": "05_GalleryBench",
+      "label": "버건디 전시 벤치",
+      "group": "Common",
+      "pivot": "floor",
+      "size": {
+        "x": 1.46,
+        "y": 0.5151,
+        "z": 0.488
+      },
+      "lights": [],
+      "triangles": 1860,
+      "renderers": 3
+    },
+    {
+      "id": "06_RopeBarrier",
+      "label": "벨벳 로프 펜스",
+      "group": "Common",
+      "pivot": "floor",
+      "size": {
+        "x": 1.5791,
+        "y": 0.921,
+        "z": 0.2591
+      },
+      "lights": [],
+      "triangles": 2544,
+      "renderers": 3
+    },
+    {
+      "id": "07_InfoLectern",
+      "label": "전시 안내대",
+      "group": "Common",
+      "pivot": "floor",
+      "size": {
+        "x": 0.43,
+        "y": 1.1014,
+        "z": 0.31
+      },
+      "lights": [],
+      "triangles": 1196,
+      "renderers": 3
+    },
+    {
+      "id": "08_CornerPlanter",
+      "label": "코너 화분",
+      "group": "Common",
+      "pivot": "floor",
+      "size": {
+        "x": 0.708,
+        "y": 1.3983,
+        "z": 0.7426
+      },
+      "lights": [],
+      "triangles": 2644,
+      "renderers": 5
+    },
+    {
+      "id": "09_DoorSurround",
+      "label": "방 입구 장식 문틀",
+      "group": "Common",
+      "pivot": "floor",
+      "size": {
+        "x": 1.68,
+        "y": 2.64,
+        "z": 0.204
+      },
+      "lights": [],
+      "triangles": 1082,
+      "renderers": 2
+    },
+    {
+      "id": "10_EntranceSign",
+      "label": "입구 간판",
+      "group": "Common",
+      "pivot": "wall",
+      "size": {
+        "x": 1.65,
+        "y": 0.43,
+        "z": 0.0635
+      },
+      "lights": [],
+      "triangles": 1528,
+      "renderers": 3
+    },
+    {
+      "id": "11_MarineSpecimen",
+      "label": "6번 방 해양 표본 진열장",
+      "group": "Marine06",
+      "pivot": "floor",
+      "size": {
+        "x": 0.76,
+        "y": 1.405,
+        "z": 0.67
+      },
+      "lights": [
+        {
+          "position": {
+            "x": 0,
+            "y": 1.16,
+            "z": -0.1
+          },
+          "color": "#70CEC5",
+          "intensity": 0.7,
+          "range": 1.6,
+          "spot": false
+        }
+      ],
+      "triangles": 4744,
+      "renderers": 7
+    },
+    {
+      "id": "12_MarineSonar",
+      "label": "6번 방 소나 콘솔",
+      "group": "Marine06",
+      "pivot": "floor",
+      "size": {
+        "x": 0.51,
+        "y": 1.2533,
+        "z": 0.38
+      },
+      "lights": [],
+      "triangles": 3724,
+      "renderers": 4
+    },
+    {
+      "id": "13_MaidTeaCart",
+      "label": "8번 방 티 카트",
+      "group": "Maid08",
+      "pivot": "floor",
+      "size": {
+        "x": 0.794,
+        "y": 0.963,
+        "z": 0.46
+      },
+      "lights": [],
+      "triangles": 6748,
+      "renderers": 6
+    },
+    {
+      "id": "14_MaidHaloClock",
+      "label": "8번 방 헤일로 시계",
+      "group": "Maid08",
+      "pivot": "floor",
+      "size": {
+        "x": 0.602,
+        "y": 1.521,
+        "z": 0.4693
+      },
+      "lights": [],
+      "triangles": 4660,
+      "renderers": 5
+    }
+  ],
+  "placements": [
+    {
+      "group": "Entrance",
+      "asset": "10_EntranceSign",
+      "position": {
+        "x": 0,
+        "y": 2.25,
+        "z": 0
+      },
+      "yaw": 0
+    },
+    {
+      "group": "Entrance",
+      "asset": "07_InfoLectern",
+      "position": {
+        "x": -1.65,
+        "y": 0,
+        "z": -0.15
+      },
+      "yaw": 20
+    },
+    {
+      "group": "Entrance",
+      "asset": "08_CornerPlanter",
+      "position": {
+        "x": 1.65,
+        "y": 0,
+        "z": -0.15
+      },
+      "yaw": 0
+    },
+    {
+      "group": "Entrance",
+      "asset": "03_WallSconce",
+      "position": {
+        "x": -2.3,
+        "y": 1.85,
+        "z": -1.3
+      },
+      "yaw": -90
+    },
+    {
+      "group": "Entrance",
+      "asset": "01_WallPanel",
+      "position": {
+        "x": -2.3,
+        "y": 0,
+        "z": -1.3
+      },
+      "yaw": -90
+    },
+    {
+      "group": "Entrance",
+      "asset": "03_WallSconce",
+      "position": {
+        "x": 2.3,
+        "y": 1.85,
+        "z": -1.3
+      },
+      "yaw": 90
+    },
+    {
+      "group": "Entrance",
+      "asset": "01_WallPanel",
+      "position": {
+        "x": 2.3,
+        "y": 0,
+        "z": -1.3
+      },
+      "yaw": 90
+    },
+    {
+      "group": "MainGallery",
+      "asset": "04_PictureLight",
+      "position": {
+        "x": -3.5,
+        "y": 2.5,
+        "z": 0
+      },
+      "yaw": 0
+    },
+    {
+      "group": "MainGallery",
+      "asset": "06_RopeBarrier",
+      "position": {
+        "x": -3.5,
+        "y": 0,
+        "z": -1.2
+      },
+      "yaw": 0
+    },
+    {
+      "group": "MainGallery",
+      "asset": "04_PictureLight",
+      "position": {
+        "x": 0,
+        "y": 2.5,
+        "z": 0
+      },
+      "yaw": 0
+    },
+    {
+      "group": "MainGallery",
+      "asset": "06_RopeBarrier",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": -1.2
+      },
+      "yaw": 0
+    },
+    {
+      "group": "MainGallery",
+      "asset": "04_PictureLight",
+      "position": {
+        "x": 3.5,
+        "y": 2.5,
+        "z": 0
+      },
+      "yaw": 0
+    },
+    {
+      "group": "MainGallery",
+      "asset": "06_RopeBarrier",
+      "position": {
+        "x": 3.5,
+        "y": 0,
+        "z": -1.2
+      },
+      "yaw": 0
+    },
+    {
+      "group": "MainGallery",
+      "asset": "03_WallSconce",
+      "position": {
+        "x": -4.8,
+        "y": 1.9,
+        "z": 0
+      },
+      "yaw": 0
+    },
+    {
+      "group": "MainGallery",
+      "asset": "03_WallSconce",
+      "position": {
+        "x": -1.8,
+        "y": 1.9,
+        "z": 0
+      },
+      "yaw": 0
+    },
+    {
+      "group": "MainGallery",
+      "asset": "03_WallSconce",
+      "position": {
+        "x": 1.8,
+        "y": 1.9,
+        "z": 0
+      },
+      "yaw": 0
+    },
+    {
+      "group": "MainGallery",
+      "asset": "03_WallSconce",
+      "position": {
+        "x": 4.8,
+        "y": 1.9,
+        "z": 0
+      },
+      "yaw": 0
+    },
+    {
+      "group": "MainGallery",
+      "asset": "05_GalleryBench",
+      "position": {
+        "x": -3.3,
+        "y": 0,
+        "z": -3.15
+      },
+      "yaw": 180
+    },
+    {
+      "group": "MainGallery",
+      "asset": "05_GalleryBench",
+      "position": {
+        "x": 3.3,
+        "y": 0,
+        "z": -3.15
+      },
+      "yaw": 180
+    },
+    {
+      "group": "MainGallery",
+      "asset": "08_CornerPlanter",
+      "position": {
+        "x": -5.2,
+        "y": 0,
+        "z": -3.3
+      },
+      "yaw": 0
+    },
+    {
+      "group": "MainGallery",
+      "asset": "08_CornerPlanter",
+      "position": {
+        "x": 5.2,
+        "y": 0,
+        "z": -3.3
+      },
+      "yaw": 0
+    },
+    {
+      "group": "MainGallery",
+      "asset": "02_CornerPilaster",
+      "position": {
+        "x": -5.3,
+        "y": 0,
+        "z": 0
+      },
+      "yaw": 0
+    },
+    {
+      "group": "MainGallery",
+      "asset": "02_CornerPilaster",
+      "position": {
+        "x": 5.3,
+        "y": 0,
+        "z": 0
+      },
+      "yaw": 0
+    },
+    {
+      "group": "MainGallery",
+      "asset": "01_WallPanel",
+      "position": {
+        "x": -4,
+        "y": 0,
+        "z": 0
+      },
+      "yaw": 0
+    },
+    {
+      "group": "MainGallery",
+      "asset": "01_WallPanel",
+      "position": {
+        "x": -2,
+        "y": 0,
+        "z": 0
+      },
+      "yaw": 0
+    },
+    {
+      "group": "MainGallery",
+      "asset": "01_WallPanel",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "yaw": 0
+    },
+    {
+      "group": "MainGallery",
+      "asset": "01_WallPanel",
+      "position": {
+        "x": 2,
+        "y": 0,
+        "z": 0
+      },
+      "yaw": 0
+    },
+    {
+      "group": "MainGallery",
+      "asset": "01_WallPanel",
+      "position": {
+        "x": 4,
+        "y": 0,
+        "z": 0
+      },
+      "yaw": 0
+    },
+    {
+      "group": "Corridor",
+      "asset": "09_DoorSurround",
+      "position": {
+        "x": -0.98,
+        "y": 0,
+        "z": 1.38
+      },
+      "yaw": -90
+    },
+    {
+      "group": "Corridor",
+      "asset": "01_WallPanel",
+      "position": {
+        "x": -0.92,
+        "y": 0,
+        "z": -1.8
+      },
+      "yaw": -90
+    },
+    {
+      "group": "Corridor",
+      "asset": "03_WallSconce",
+      "position": {
+        "x": -0.91,
+        "y": 1.85,
+        "z": -1.8
+      },
+      "yaw": -90
+    },
+    {
+      "group": "Corridor",
+      "asset": "01_WallPanel",
+      "position": {
+        "x": -0.92,
+        "y": 0,
+        "z": -0.25
+      },
+      "yaw": -90
+    },
+    {
+      "group": "Corridor",
+      "asset": "03_WallSconce",
+      "position": {
+        "x": -0.91,
+        "y": 1.85,
+        "z": -0.25
+      },
+      "yaw": -90
+    },
+    {
+      "group": "Corridor",
+      "asset": "09_DoorSurround",
+      "position": {
+        "x": 0.98,
+        "y": 0,
+        "z": 1.38
+      },
+      "yaw": 90
+    },
+    {
+      "group": "Corridor",
+      "asset": "01_WallPanel",
+      "position": {
+        "x": 0.92,
+        "y": 0,
+        "z": -1.8
+      },
+      "yaw": 90
+    },
+    {
+      "group": "Corridor",
+      "asset": "03_WallSconce",
+      "position": {
+        "x": 0.91,
+        "y": 1.85,
+        "z": -1.8
+      },
+      "yaw": 90
+    },
+    {
+      "group": "Corridor",
+      "asset": "01_WallPanel",
+      "position": {
+        "x": 0.92,
+        "y": 0,
+        "z": -0.25
+      },
+      "yaw": 90
+    },
+    {
+      "group": "Corridor",
+      "asset": "03_WallSconce",
+      "position": {
+        "x": 0.91,
+        "y": 1.85,
+        "z": -0.25
+      },
+      "yaw": 90
+    },
+    {
+      "group": "Marine06",
+      "asset": "11_MarineSpecimen",
+      "position": {
+        "x": -0.9,
+        "y": 0,
+        "z": -1.15
+      },
+      "yaw": 180
+    },
+    {
+      "group": "Marine06",
+      "asset": "12_MarineSonar",
+      "position": {
+        "x": 0.95,
+        "y": 0,
+        "z": -1.15
+      },
+      "yaw": 155
+    },
+    {
+      "group": "Marine06",
+      "asset": "04_PictureLight",
+      "position": {
+        "x": -1.85,
+        "y": 2.45,
+        "z": 0.5
+      },
+      "yaw": -90
+    },
+    {
+      "group": "Marine06",
+      "asset": "01_WallPanel",
+      "position": {
+        "x": -2,
+        "y": 0,
+        "z": 0.5
+      },
+      "yaw": -90
+    },
+    {
+      "group": "Marine06",
+      "asset": "03_WallSconce",
+      "position": {
+        "x": -2,
+        "y": 1.85,
+        "z": -1.15
+      },
+      "yaw": -90
+    },
+    {
+      "group": "Maid08",
+      "asset": "13_MaidTeaCart",
+      "position": {
+        "x": 0.95,
+        "y": 0,
+        "z": -1.15
+      },
+      "yaw": 165
+    },
+    {
+      "group": "Maid08",
+      "asset": "14_MaidHaloClock",
+      "position": {
+        "x": -0.95,
+        "y": 0,
+        "z": -1.15
+      },
+      "yaw": 180
+    },
+    {
+      "group": "Maid08",
+      "asset": "04_PictureLight",
+      "position": {
+        "x": 1.85,
+        "y": 2.45,
+        "z": 0.5
+      },
+      "yaw": 90
+    },
+    {
+      "group": "Maid08",
+      "asset": "01_WallPanel",
+      "position": {
+        "x": 2,
+        "y": 0,
+        "z": 0.5
+      },
+      "yaw": 90
+    },
+    {
+      "group": "Maid08",
+      "asset": "03_WallSconce",
+      "position": {
+        "x": 2,
+        "y": 1.85,
+        "z": -1.15
+      },
+      "yaw": 90
+    }
+  ],
+  "note": "Reference decoration groups only. Character 05 omitted; Marine06 and Maid08 are separate room groups."
+}

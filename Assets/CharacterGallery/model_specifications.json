@@ -1,0 +1,60 @@
+{
+  "units": "meters",
+  "frame": [
+    2.0,
+    1.2125,
+    0.105
+  ],
+  "sheet": [
+    1.8,
+    1.0125
+  ],
+  "base": [
+    0.88,
+    0.53,
+    0.145
+  ],
+  "cutout_thickness": 0.012,
+  "meshes": {
+    "Frame_16x9": {
+      "triangles": 4290,
+      "vertices": 3548
+    },
+    "Standee_Base": {
+      "triangles": 3480,
+      "vertices": 2648
+    },
+    "Jiangshi": {
+      "triangles": 1032,
+      "vertices": 518
+    },
+    "GothicPriest": {
+      "triangles": 1396,
+      "vertices": 700
+    },
+    "DarkDemon": {
+      "triangles": 748,
+      "vertices": 376
+    },
+    "ContemporaryAgent": {
+      "triangles": 264,
+      "vertices": 134
+    },
+    "FantasyNun": {
+      "triangles": 936,
+      "vertices": 470
+    },
+    "MarineBeastkin": {
+      "triangles": 648,
+      "vertices": 326
+    },
+    "AndroidRat": {
+      "triangles": 160,
+      "vertices": 82
+    },
+    "AndroidMaid": {
+      "triangles": 588,
+      "vertices": 296
+    }
+  }
+}

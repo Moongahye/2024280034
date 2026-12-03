@@ -51,7 +51,7 @@ PrefabInstance:
     - target: {fileID: -4429576468602203823, guid: 2bfe55f3b50cf2c4fb5f15837cd032ba, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: b29ab85e320c6174cac32b874d134581, type: 2}
+      objectReference: {fileID: 2100000, guid: cfda13378def6884caa86fd05596c517, type: 2}
     - target: {fileID: 919132149155446097, guid: 2bfe55f3b50cf2c4fb5f15837cd032ba, type: 3}
       propertyPath: m_Name
       value: standee_gothic_boy

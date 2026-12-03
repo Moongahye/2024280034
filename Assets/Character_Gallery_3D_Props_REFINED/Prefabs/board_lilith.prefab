@@ -51,7 +51,7 @@ PrefabInstance:
     - target: {fileID: -6519919669229920727, guid: 1b9c0692d3526614eb7e96d63411fb2b, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: c2c9cca7cad014246be9af80da61f7d1, type: 2}
+      objectReference: {fileID: 2100000, guid: a1a2d137a993b2940b89ddfdf2d316fb, type: 2}
     - target: {fileID: 919132149155446097, guid: 1b9c0692d3526614eb7e96d63411fb2b, type: 3}
       propertyPath: m_Name
       value: board_lilith

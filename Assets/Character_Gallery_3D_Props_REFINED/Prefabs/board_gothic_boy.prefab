@@ -51,7 +51,7 @@ PrefabInstance:
     - target: {fileID: -6519919669229920727, guid: 9e5a84521a229b8438c2c4220bbef81e, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: e94a2485c22ea8b47bbee16def401383, type: 2}
+      objectReference: {fileID: 2100000, guid: 386892859b926484d852653da064d8b6, type: 2}
     - target: {fileID: 919132149155446097, guid: 9e5a84521a229b8438c2c4220bbef81e, type: 3}
       propertyPath: m_Name
       value: board_gothic_boy
