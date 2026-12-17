@@ -1,0 +1,110 @@
+{
+  "status": "PASS",
+  "method": "Read-only check of serialized V2 exhibit anchors, door exclusion areas, and supplemental art clearance. This is not a Unity play-mode or rendered visual test.",
+  "stations": [
+    {
+      "theme": "Maid",
+      "propLocal": {
+        "x": -2.340029,
+        "y": 0.04,
+        "z": 1
+      },
+      "galleryLocal": {
+        "x": 9.82626084390995,
+        "y": 0.03560818,
+        "z": -7.219700620407851
+      }
+    },
+    {
+      "theme": "Marine",
+      "propLocal": {
+        "x": -2.340029,
+        "y": 0.04,
+        "z": 1
+      },
+      "galleryLocal": {
+        "x": -9.83467750130514,
+        "y": 0.03560818,
+        "z": -4.965670818958541
+      }
+    },
+    {
+      "theme": "Demon",
+      "propLocal": {
+        "x": -2.956439,
+        "y": 0.04,
+        "z": 1
+      },
+      "galleryLocal": {
+        "x": 3.9283365379171737,
+        "y": 0.03560818,
+        "z": -17.06129369820816
+      }
+    },
+    {
+      "theme": "Nun",
+      "propLocal": {
+        "x": 2.5974948,
+        "y": 0.04,
+        "z": 1
+      },
+      "galleryLocal": {
+        "x": 3.9025052613343036,
+        "y": 0.03560818,
+        "z": -3.244057516384749
+      }
+    },
+    {
+      "theme": "Rat",
+      "propLocal": {
+        "x": -2.340029,
+        "y": 0.04,
+        "z": 1
+      },
+      "galleryLocal": {
+        "x": -3.674307189315938,
+        "y": 0.03560818,
+        "z": 5.9836809126120905
+      }
+    },
+    {
+      "theme": "Jiangshi",
+      "propLocal": {
+        "x": -2.340029,
+        "y": 0.04,
+        "z": 1
+      },
+      "galleryLocal": {
+        "x": 3.865736214813816,
+        "y": 0.03560818,
+        "z": 3.217599969675704
+      }
+    },
+    {
+      "theme": "Agent",
+      "propLocal": {
+        "x": -2.7356353,
+        "y": 0.04,
+        "z": 1
+      },
+      "galleryLocal": {
+        "x": -2.7448350713457175,
+        "y": 0.03560818,
+        "z": -17.124622226235978
+      }
+    },
+    {
+      "theme": "Priest",
+      "propLocal": {
+        "x": -2.340029,
+        "y": 0.04,
+        "z": 1
+      },
+      "galleryLocal": {
+        "x": -8.283322615283035,
+        "y": 0.03560818,
+        "z": -17.836603558314437
+      }
+    }
+  ]
+}

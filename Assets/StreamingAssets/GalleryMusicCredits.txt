@@ -1,0 +1,11 @@
+Clair de lune (Suite bergamasque, III)
+Composer: Claude Debussy
+Piano performance: Laurens Goedhart (2011)
+Recording license: Creative Commons Attribution 3.0 Unported (CC BY 3.0)
+License: https://creativecommons.org/licenses/by/3.0/
+Source: https://commons.wikimedia.org/wiki/File:Clair_de_lune_(Claude_Debussy)_Suite_bergamasque.ogg
+Original performance source: https://soundcloud.com/laurensgoedhart/claude-debussys-clair-de-lune
+Changes: the recording file is unchanged; playback volume, fade-in and looping are configured in Unity. Unity may transcode for the build target.
+
+UI Click and Enter: adapted in volume from the two button sounds already present in this project.
+UI Open, Close and Page: synthesized for this gallery.

@@ -1,0 +1,30 @@
+기존 씬: Assets/Scene/mungahye.unity
+백업: Assets/GalleryInteractionFix/Backups/mungahye_before_20261216_190211.unity
+액자 등록: DisplaySet_02_GothicPriest/Frame_02_GothicPriest / 이미지 1
+액자 등록: DisplaySet_06_MarineBeastkin/Frame_06_MarineBeastkin / 이미지 1
+액자 등록: DisplaySet_01_Jiangshi/Frame_01_Jiangshi / 이미지 1
+액자 등록: DisplaySet_07_AndroidRat/Frame_07_AndroidRat / 이미지 1
+액자 등록: DisplaySet_08_AndroidMaid/Frame_08_AndroidMaid / 이미지 1
+비어 있는 액자 그룹 유지: GALLERY_ANCHOR/NEW_WING__LibraryGallery/04_EXHIBITS__MoveOrReplace/LEFT_Wall_Artwork_01__ArtworkReplaceMe
+액자 등록: GALLERY_ANCHOR/NEW_WING__LibraryGallery/04_EXHIBITS__MoveOrReplace/LEFT_Wall_Artwork_01__ArtworkReplaceMe (1) / 이미지 1
+비어 있는 액자 그룹 유지: GALLERY_ANCHOR/NEW_WING__LibraryGallery/04_EXHIBITS__MoveOrReplace/LEFT_Wall_Artwork_02__ArtworkReplaceMe
+비어 있는 액자 그룹 유지: GALLERY_ANCHOR/NEW_WING__LibraryGallery/04_EXHIBITS__MoveOrReplace/LEFT_Wall_Artwork_02__ArtworkReplaceMe (1)
+비어 있는 액자 그룹 유지: GALLERY_ANCHOR/NEW_WING__LibraryGallery/04_EXHIBITS__MoveOrReplace/RIGHT_Wall_Artwork_01__ArtworkReplaceMe
+비어 있는 액자 그룹 유지: GALLERY_ANCHOR/NEW_WING__LibraryGallery/04_EXHIBITS__MoveOrReplace/RIGHT_Wall_Artwork_02__ArtworkReplaceMe
+비어 있는 액자 그룹 유지: GALLERY_ANCHOR/NEW_WING__LibraryGallery/04_EXHIBITS__MoveOrReplace/LEFT_Side_Artwork__ArtworkReplaceMe
+비어 있는 액자 그룹 유지: GALLERY_ANCHOR/NEW_WING__LibraryGallery/04_EXHIBITS__MoveOrReplace/RIGHT_Side_Artwork__ArtworkReplaceMe
+비어 있는 액자 그룹 유지: GALLERY_ANCHOR/NEW_WING__LibraryGallery/04_EXHIBITS__MoveOrReplace/LEFT_Back_Artwork__ArtworkReplaceMe
+비어 있는 액자 그룹 유지: GALLERY_ANCHOR/NEW_WING__LibraryGallery/04_EXHIBITS__MoveOrReplace/RIGHT_Back_Artwork__ArtworkReplaceMe
+비어 있는 액자 그룹 유지: GALLERY_ANCHOR/NEW_WING__LibraryGallery/04_EXHIBITS__MoveOrReplace/LOBBY_LEFT_01__ArtworkReplaceMe
+비어 있는 액자 그룹 유지: GALLERY_ANCHOR/NEW_WING__LibraryGallery/04_EXHIBITS__MoveOrReplace/LOBBY_RIGHT_01__ArtworkReplaceMe
+비어 있는 액자 그룹 유지: GALLERY_ANCHOR/NEW_WING__LibraryGallery/04_EXHIBITS__MoveOrReplace/LOBBY_LEFT_02__ArtworkReplaceMe
+비어 있는 액자 그룹 유지: GALLERY_ANCHOR/NEW_WING__LibraryGallery/04_EXHIBITS__MoveOrReplace/LOBBY_RIGHT_02__ArtworkReplaceMe
+플레이어 시점과 겹치는 일반 카메라 비활성화: Camera (3)
+문 추가: Door_LeftGallery / 폭 20.3 / 높이 30.5
+문 추가: Door_RightGallery / 폭 20.3 / 높이 30.5
+문 추가: Door_EntryPassage / 폭 26.9 / 높이 30.5
+원화 E키 대상: 9 (기존 Exhibit 3, 액자 감지 6)
+열리는 문 묶음: 3
+상호작용 거리: 32.6 world units (현재 씬 배율 반영)
+기존 이동 속도, 플레이어 위치, 벽, 원화, 재질과 조명은 유지했습니다.
+플레이 확인: 문 열기/닫기, 모든 액자의 E키, 책 페이지, 벽 안내, E/Esc 닫기, 이동 복귀.

@@ -1,0 +1,4 @@
+PASS: Unity 6.3 Runtime ENABLE_INPUT_SYSTEM (warnings as errors)
+PASS: Unity 6.3 Editor ENABLE_INPUT_SYSTEM (warnings as errors)
+PASS: Unity 6.3 Runtime ENABLE_LEGACY_INPUT_MANAGER (warnings as errors)
+PASS: Unity 6.3 Editor ENABLE_LEGACY_INPUT_MANAGER (warnings as errors)

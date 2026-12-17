@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0d23b4a6134497be8a09f621ce223445, type: 3}
+  m_Name: VisitCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::DarkGalleryUpgrade.GalleryVisitCatalog
+  storageKey: PortfolioGallery.Visited.b455c77f6323fb146b931b97c41df266
+  entries:
+  - id: GlobalObjectId_V1-2-b455c77f6323fb146b931b97c41df266-123853465-0
+    title: "01 \xB7 \uB3D9\uC591\uD48D \uAC15\uC2DC"
+    theme: Jiangshi
+  - id: GlobalObjectId_V1-2-b455c77f6323fb146b931b97c41df266-2102606415-0
+    title: "02 \xB7 \uACE0\uB515 \uD310\uD0C0\uC9C0 \uC0AC\uC81C"
+    theme: Priest
+  - id: GlobalObjectId_V1-2-b455c77f6323fb146b931b97c41df266-1060799912-0
+    title: "03 \xB7 \uB2E4\uD06C \uD310\uD0C0\uC9C0 \uC545\uB9C8"
+    theme: Demon
+  - id: b455c77f6323fb146b931b97c41df266:illustration:Demon
+    title: "04 \xB7 \uC545\uB9C8 \uD569\uC791"
+    theme: Demon
+  - id: GlobalObjectId_V1-2-b455c77f6323fb146b931b97c41df266-2132502950-0
+    title: "05 \xB7 \uD604\uB300\uD48D \uC804\uD22C\uC694\uC6D0"
+    theme: Agent
+  - id: b455c77f6323fb146b931b97c41df266:illustration:Nun
+    title: "06 \xB7 \uC218\uB140 \uC77C\uB7EC\uC2A4\uD2B8"
+    theme: Nun
+  - id: GlobalObjectId_V1-2-b455c77f6323fb146b931b97c41df266-2106879614-0
+    title: "07 \xB7 \uD574\uC591\uB3C4\uC2DC \uC218\uC778"
+    theme: Marine
+  - id: GlobalObjectId_V1-2-b455c77f6323fb146b931b97c41df266-622003435-0
+    title: "08 \xB7 \uC548\uB4DC\uB85C\uC774\uB4DC \uBA54\uC774\uB4DC"
+    theme: Maid

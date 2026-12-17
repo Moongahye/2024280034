@@ -4,31 +4,30 @@ using UnityEngine.UI;
 
 public class SceneFader : MonoBehaviour
 {
-    public float duration = 0.6f;       // 페이드에 걸리는 시간(초)
-    public AnimationCurve curve = AnimationCurve.EaseInOut(0f, 0f, 1f, 1f);   // 변수에 추가
+    public float duration = .6f;
+    public AnimationCurve curve = AnimationCurve.EaseInOut(0, 0, 1, 1);
     private Image black;
-    private float alpha = 1f;           // 1 은 검은 화면, 0 은 투명
-    private string nextScene;           // 넘어갈 씬. 비어 있으면 밝아지는 중
+    private float alpha = 1;
+    private string nextScene;
     private static SceneFader current;
-
+    public static bool IsTransitioning => current != null && current.nextScene != null;
     private void Awake()
     {
-        current = this;
-        black = GetComponent<Image>();
-        black.raycastTarget = false;    // 버튼 클릭을 막지 않게
-        black.color = Color.black;      // 시작은 검은 화면
+        current = this; black = GetComponent<Image>();
+        if (black != null) { black.raycastTarget = false; black.color = Color.black; }
     }
-
+    private void OnDestroy() { if (current == this) current = null; }
     private void Update()
     {
-        float target = (nextScene == null) ? 0f : 1f;
-        alpha = Mathf.MoveTowards(alpha, target, Time.deltaTime / duration);
-        black.color = new Color(0f, 0f, 0f, curve.Evaluate(alpha));               // 교체
-        if (nextScene != null && alpha >= 1f) SceneManager.LoadScene(nextScene);
+        alpha = Mathf.MoveTowards(alpha, nextScene == null ? 0 : 1, Time.unscaledDeltaTime / Mathf.Max(.01f, duration));
+        if (black != null) black.color = new Color(0, 0, 0, curve == null ? alpha : curve.Evaluate(alpha));
+        if (nextScene != null && alpha >= 1) SceneManager.LoadScene(nextScene);
     }
     public static void Go(string sceneName)
     {
-        if (current == null) SceneManager.LoadScene(sceneName);
-        else current.nextScene = sceneName;
+        if (string.IsNullOrWhiteSpace(sceneName) || IsTransitioning) return;
+        if (current == null) { SceneManager.LoadScene(sceneName); return; }
+        current.nextScene = sceneName;
+        if (current.black != null) current.black.raycastTarget = true;
     }
 }
